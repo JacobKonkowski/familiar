@@ -1,0 +1,23 @@
+[package]
+name = "familiar-app"
+description = "Familiar's window and tray icon."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+# The library has its own name so it can't collide with the binary's on Windows.
+name = "familiar_app_lib"
+
+[[bin]]
+name = "familiar-app"
+path = "src/main.rs"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+familiar-core.workspace = true
+familiar-runtime.workspace = true
+serde.workspace = true
+tauri = { version = "2", features = ["tray-icon"] }

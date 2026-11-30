@@ -1,0 +1,17 @@
+[package]
+name = "familiar-cli"
+description = "Runs Familiar in a terminal, for testing without the window."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "familiar"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+familiar-core.workspace = true
+familiar-llm.workspace = true
+familiar-runtime.workspace = true
+familiar-speech.workspace = true

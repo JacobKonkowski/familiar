@@ -1,0 +1,10 @@
+[package]
+name = "familiar-audio"
+description = "Microphone capture for Familiar."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+cpal.workspace = true

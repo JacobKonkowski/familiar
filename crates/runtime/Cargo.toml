@@ -1,0 +1,12 @@
+[package]
+name = "familiar-runtime"
+description = "Runs Familiar: wires the microphone and speech models to the conversation state machine."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+familiar-audio.workspace = true
+familiar-core.workspace = true
+familiar-speech.workspace = true
